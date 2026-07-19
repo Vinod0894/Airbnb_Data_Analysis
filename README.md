@@ -14,8 +14,7 @@ The goal is to uncover insights into **pricing variations, availability patterns
 - Exploratory Data Analysis (EDA)  
 - Streamlit Web Application Development  
 - MongoDB Atlas (NoSQL Database)  
-- Geospatial Visualization  
-- Tableau / Power BI Dashboarding  
+- Geospatial Visualization
 
 ---
 

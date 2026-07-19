@@ -1,0 +1,9 @@
+pandas
+streamlit
+streamlit-option-menu
+seaborn
+plotly
+matplotlib
+pillow
+pymongo
+ipykernel

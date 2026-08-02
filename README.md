@@ -1,5 +1,9 @@
 # 🏡 Airbnb Analysis
 
+### Video Link
+https://www.linkedin.com/posts/vinod-r-467a48276_project-4-airbnb-analysis-ugcPost-7484861280734949376-7CHw/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAENuFI8BEqwFM8YjuiKM8CRU5uMliVj9tpo
+
+
 ---
 
 ## 🚀 Project Overview
